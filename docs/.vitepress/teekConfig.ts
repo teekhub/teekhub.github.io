@@ -115,7 +115,7 @@ export const teekConfig = defineTeekConfig({
   comment: {
     provider: "twikoo",
     options: {
-      envId: "https://twikoo.youngkbt.cn/",
+      envId: "https://twikoo.teek.top/.netlify/functions/twikoo",
     },
   },
   vitePlugins: {
