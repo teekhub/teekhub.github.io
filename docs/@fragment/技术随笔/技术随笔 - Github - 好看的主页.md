@@ -70,10 +70,10 @@ tags:
 
 ## My Blog Websites
 
-- 1️⃣ Main(fast)：<https://notes.youngkbt.cn/>
-- 2️⃣ GitHub Pages(fast)：<https://github.notes.youngkbt.cn/>
-- 3️⃣ Gitee Pages(fast)：<http://gitee.notes.youngkbt.cn/>
-- 4️⃣ My Server(slow)：<https://server.notes.youngkbt.cn/>
+- 1️⃣ Main(fast)：<https://notes.teek.top/>
+- 2️⃣ GitHub Pages(fast)：<https://github.notes.teek.top/>
+- 3️⃣ Gitee Pages(fast)：<http://gitee.notes.teek.top/>
+- 4️⃣ My Server(slow)：<https://server.notes.teek.top/>
 ```
 
 其中 `a` 标签和 `img` 标签的 `src` 就是第三方提供的路径，如果你想直接使用我的效果卡片，那么只需要把第 2 行的 `https://github-readme-stats.vercel.app/api?username=teekhub&theme=algolia&count_private=true&show_icons=true` 的 `username` 改成你自己的 GitHub 用户名，包括第 6 行的 `username`。其他不变。

@@ -15,8 +15,8 @@ export default {
       text: "我的",
       items: [
         { text: "收藏", link: "/whell/web/" },
-        { text: "Vue2-Admin", link: "https://vue2-admin.youngkbt.cn/" },
-        { text: "Vue3-Admin", link: "https://vue3-admin.youngkbt.cn/" },
+        { text: "Vue2-Admin", link: "https://vue2-design.teek.top/" },
+        { text: "Vue3-Admin", link: "https://vue3-design.teek.top/" },
       ],
     },
   ],
